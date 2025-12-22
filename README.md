@@ -1,6 +1,6 @@
 # 👋 Hi, I'm PixiBixi!
 
-🔧 **Site Reliability Engineer (SRE)**
+🔧 **Senior Site Reliability Engineer (SRE)**
 🚀 Specializing in Kubernetes (GKE, EKS, OVH) & Cloud Infrastructure (AWS, GCP, OVH, Azure)
 
 ---
@@ -20,18 +20,18 @@
 ## 🛠️ Top Skills
 
 - **Cloud Platforms:** AWS, GCP, OVH, Azure
-- **Infrastructure as Code:** Terraform, Ansible
+- **Infrastructure as Code:** Terraform, Terragrunt, Ansible
 - **Databases:** PostgreSQL, MariaDB, AWS RDS, GCP CloudSQL
-- **Monitoring & Alerting:** Prometheus, Thanos, Grafana, Loki, Oncall, AlertManager
+- **Monitoring & Alerting:** Prometheus, Thanos, Grafana, Loki, Grafana Oncall, AlertManager
 - **Networking & Load Balancing:** HAproxy, Varnish
-- **Kubernetes:** EKS, GKE, on-prem (Rancher, ArgoCD)
+- **Kubernetes:** EKS, GKE, AKS, on-prem (Rancher, ArgoCD)
 - **Automation:** Bash Scripting, GitOps
 
 ---
 
 ## 💼 Work Experience
 
-**Equativ – System Engineer**
+**Equativ – Site Reliability Engineer**
 *October 2022 – Present*
 
 - Maintain ~4500 servers (OVH, LeaseWeb, AWS) across 5 regions (EU, NA, APAC) using GitOps principle
@@ -68,6 +68,6 @@
 ## ✈️ Hobbies
 
 - **Travel** — Exploring new places and cultures
-- **Cooking** — Creating and enjoying delicious food
+- **Cooking** — Creating and enjoying delicious food - [my recipes](https://cuisine.jdelgado.fr/)
 
 ---
