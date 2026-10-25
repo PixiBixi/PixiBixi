@@ -25,7 +25,7 @@ before it becomes a runbook.
 role:      Senior SRE / Platform Engineer @ Equativ
 based_in:  France 🇫🇷
 focus:     [ kubernetes, gitops, observability, finops, automation ]
-scale:     { servers: ~4500, clusters: ~30, qps: 2.5M, regions: 5 }
+scale:     { servers: ~4500, clusters: ~30, qps: 8M, regions: 5 }
 currently: writing kubectl plugins and Prometheus exporters in Go
 fuel:      coffee, travel, and cooking way too much food
 ```
@@ -38,7 +38,7 @@ fuel:      coffee, travel, and cooking way too much food
 |---|---|
 | 🖥️ **~4 500 servers** | OVH, LeaseWeb, AWS, managed as code |
 | ☸️ **~30 Kubernetes clusters** | on-prem (Rancher, RKE2) + GKE / EKS |
-| ⚡ **2.5M QPS** | worldwide adserving traffic, low latency |
+| ⚡ **8M QPS** | worldwide adserving traffic, low latency |
 | 🌍 **5 regions** | EU, NA, APAC |
 | 📈 **Thanos** | long-term metrics across every cluster |
 
